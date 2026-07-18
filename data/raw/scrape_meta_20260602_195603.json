@@ -1,0 +1,13 @@
+{
+  "scrape_timestamp": "20260602_195603",
+  "total_records": 500,
+  "sources": {
+    "urlhaus": 0,
+    "feodo": 0,
+    "simulated": 500
+  },
+  "files": [
+    "/home/claude/cyberthreat/data/raw/simulated_20260602_195603.csv",
+    "/home/claude/cyberthreat/data/raw/combined_raw_20260602_195603.csv"
+  ]
+}

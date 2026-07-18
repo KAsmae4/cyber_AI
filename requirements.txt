@@ -1,0 +1,20 @@
+# Cyber Threat Map — Python dependencies
+
+# Web scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+selenium>=4.15.0          # optional: for JS-heavy sites
+lxml>=4.9.0               # fast HTML parser for BS4
+
+# Data processing
+pandas>=2.1.0
+numpy>=1.26.0
+scikit-learn>=1.3.0       # LabelEncoder, MinMaxScaler
+
+# Dashboard
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# Utilities
+python-dateutil>=2.8.2
+tqdm>=4.66.0              # progress bars in scraper

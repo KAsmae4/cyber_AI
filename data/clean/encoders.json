@@ -1,0 +1,31 @@
+{
+  "attack_type": [
+    "bruteforce",
+    "ddos",
+    "exploit",
+    "malware",
+    "phishing",
+    "ransomware",
+    "sqli",
+    "xss"
+  ],
+  "severity": [
+    "critical",
+    "high",
+    "low",
+    "medium"
+  ],
+  "target_sector": [
+    "Defense",
+    "Education",
+    "Energy",
+    "Finance",
+    "Government",
+    "Healthcare",
+    "Retail",
+    "Technology"
+  ],
+  "source": [
+    "simulated"
+  ]
+}

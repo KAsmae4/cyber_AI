@@ -1,0 +1,25 @@
+{
+  "scrape_timestamp": "20260602_210851",
+  "total_records": 500,
+  "sources": {
+    "urlhaus": 0,
+    "feodo": 0,
+    "simulated": 500
+  },
+  "files": [
+    "C:\\projects\\cyberthreat\\data\\raw\\combined_raw_20260602_195603.csv",
+    "C:\\projects\\cyberthreat\\data\\raw\\combined_raw_20260602_210112.csv",
+    "C:\\projects\\cyberthreat\\data\\raw\\combined_raw_20260602_210454.csv",
+    "C:\\projects\\cyberthreat\\data\\raw\\combined_raw_20260602_210707.csv",
+    "C:\\projects\\cyberthreat\\data\\raw\\combined_raw_20260602_210851.csv",
+    "C:\\projects\\cyberthreat\\data\\raw\\scrape_meta_20260602_195603.json",
+    "C:\\projects\\cyberthreat\\data\\raw\\scrape_meta_20260602_210112.json",
+    "C:\\projects\\cyberthreat\\data\\raw\\scrape_meta_20260602_210454.json",
+    "C:\\projects\\cyberthreat\\data\\raw\\scrape_meta_20260602_210707.json",
+    "C:\\projects\\cyberthreat\\data\\raw\\simulated_20260602_195603.csv",
+    "C:\\projects\\cyberthreat\\data\\raw\\simulated_20260602_210112.csv",
+    "C:\\projects\\cyberthreat\\data\\raw\\simulated_20260602_210454.csv",
+    "C:\\projects\\cyberthreat\\data\\raw\\simulated_20260602_210707.csv",
+    "C:\\projects\\cyberthreat\\data\\raw\\simulated_20260602_210851.csv"
+  ]
+}
